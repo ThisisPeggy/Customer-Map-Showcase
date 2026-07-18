@@ -1,61 +1,59 @@
-# Customer Map
+<h1 align="center">Customer Map</h1>
 
-Customer Map is a web-based workspace for export sales teams to manage global customers, develop new prospects, review market context, maintain price lists, and prepare quotations or pro-forma invoices.
+<p align="center">
+  A visual sales workspace for managing global customers, prospecting, pricing, and quotations in one place.
+</p>
 
-Live site: https://peggychan.site
+<p align="center">
+  <a href="https://peggychan.site"><strong>Live Demo</strong></a>
+</p>
 
-> This is a commercial/private project. The source code is not public.
+![Customer Map light theme](./assets/home-light.png)
 
-## What It Does
+## Overview
 
-- Global customer map with country-level customer distribution
-- Customer sidebar, country details, and local contact timing reference
-- Macro data views for country comparison and market research
-- Price list management, preview, and export
-- Quotation and PI creation with PDF-style preview
-- Quote and PI version history for repeated revisions
-- Customer development table for prospect research and cold outreach tracking
-- Outreach workflow with customer notes, email drafts, campaign filtering, and follow-up records
-- Optional OpenClaw integration for AI-assisted customer analysis and email drafting
+Customer Map is built for export businesses and international sales teams that have outgrown disconnected spreadsheets, documents, and outreach tools.
 
-## Customer Development & OpenClaw
+It connects customer locations, prospect research, sales outreach, product pricing, and quotations in one visual workspace.
 
-Customer Map includes a prospect workspace for managing potential customers before they become confirmed customers. It supports customer type fields, website notes, opportunity notes, status tracking, campaign filtering, and outreach records.
+## Features
 
-OpenClaw can be connected in a custom version to help with:
+- **Global customer map** — see prospects by country and check local contact times
+- **Prospect database** — organize customer research, opportunities, notes, and sales status
+- **Market context** — compare country-level economic and trade data
+- **Outreach workspace** — prepare campaigns, email drafts, and follow-up records
+- **Price lists** — maintain reusable product and pricing information
+- **Quotations and pro-forma invoices** — create, preview, export, and revise sales documents
+- **AI-assisted workflows** — use focused assistants for prospecting, outreach, and sales tasks
+- **Light and dark themes** — work comfortably in either appearance
 
-- Reading prospect information and website notes
-- Drafting or revising outreach emails
-- Summarizing useful customer intelligence
-- Supporting campaign-based customer selection
+## Dark Theme
 
-The public version can be used without OpenClaw. OpenClaw connection is available as a custom integration.
+![Customer Map dark theme](./assets/home-dark.png)
 
-## Versions
+## Built For
 
-The public version provides a general customer map, customer development table, price list, quotation, and PI workflow.
+- Export businesses
+- International sales teams
+- Trading companies
+- Salespeople managing customers across multiple countries
 
-Custom versions can include:
+## Project Status
 
-- Dedicated quotation and PI formats
-- Company logo, terms, payment details, and export naming rules
-- Additional product-specific templates
-- OpenClaw connection for AI-assisted prospect development workflows
+Customer Map is under active development. This repository is the official public showcase for product updates, screenshots, and feedback.
 
-For custom versions or OpenClaw integration, please contact Peggy.
+If you find the project useful or interesting, please consider giving it a ⭐.
 
-## Privacy
+## Feedback
 
-This repository is only a product showcase. It does not contain application source code, database credentials, customer data, quote data, or private business information.
+Ideas and feedback are welcome through [GitHub Issues](https://github.com/ThisisPeggy/Your-Customer-Map/issues).
 
-## 中文说明
+Please do not submit customer data or other sensitive business information.
 
-Customer Map 是一个给外贸销售使用的客户地图、客户开发和报价工作台，可以管理全球客户、开发潜在客户、查看国家信息、维护价格表，并制作报价单和 PI。
+## Source Code
 
-在线体验： https://peggychan.site
+Customer Map is proprietary software. Its source code, backend services, database configuration, and internal infrastructure are maintained privately and are not distributed through this repository.
 
-本仓库只是公开展示页，不公开源码，不包含客户数据、报价数据、数据库密钥或私人业务信息。
+## Copyright
 
-主要功能包括客户地图、国家详情、宏观数据、价格表、报价单、PI、版本回溯、客户开发表、开发信记录，以及可选的 OpenClaw 连接。
-
-如需定制报价单 / PI 格式、公司资料、导出命名规则、专属模板，或连接 OpenClaw，请联系 Peggy。
+Copyright © 2026 Peggy. All rights reserved.
