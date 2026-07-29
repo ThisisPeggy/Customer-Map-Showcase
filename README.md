@@ -1,56 +1,58 @@
-<h1 align="center">Customer Map</h1>
-
-<p align="center">
-  A visual sales workspace for managing global customers, prospecting, pricing, and quotations in one place.
-</p>
-
-<p align="center">
-  <a href="https://peggychan.site"><strong>Live Demo</strong></a>
-</p>
-
-![Customer Map light theme](./assets/home-light.png)
-
-## Overview
-
-Customer Map is built for export businesses and international sales teams that have outgrown disconnected spreadsheets, documents, and outreach tools.
-
-It connects customer locations, prospect research, sales outreach, product pricing, and quotations in one visual workspace.
-
-## Features
-
-- **Global customer map** — see prospects by country and check local contact times
-- **Prospect database** — organize customer research, opportunities, notes, and sales status
-- **Market context** — compare country-level economic and trade data
-- **Outreach workspace** — prepare campaigns, email drafts, and follow-up records
-- **Price lists** — maintain reusable product and pricing information
-- **Quotations and pro-forma invoices** — create, preview, export, and revise sales documents
-- **AI-assisted workflows** — use focused assistants for prospecting, outreach, and sales tasks
-- **Light and dark themes** — work comfortably in either appearance
-
-## Dark Theme
+<div align="center">
+  <h1>Customer Map</h1>
+  <p><strong>Your personal agentic CRM for international sales.</strong></p>
+  <p>Bring customer data, market research, outreach, product pricing, and quotations into one connected workspace.</p>
+  <p>
+    <a href="https://www.customer-map.com"><strong>Open Customer Map</strong></a>
+    ·
+    <a href="https://github.com/ThisisPeggy/Your-Customer-Map/issues">Share feedback</a>
+  </p>
+</div>
 
 ![Customer Map dark theme](./assets/home-dark.png)
 
-## Built For
+## From prospect to quote, without losing context
 
-- Export businesses
-- International sales teams
-- Trading companies
-- Salespeople managing customers across multiple countries
+Customer Map is built for export businesses, trading companies, and international sales teams that have outgrown disconnected spreadsheets and documents.
 
-## Project Status
+```text
+Markets → Prospects → Research & outreach → Product context → Quote / PI → Follow-up
+```
 
-Customer Map is under active development. This repository is the official public showcase for product updates, screenshots, and feedback.
+The same customer record flows through the map, outreach workspace, product lists, quotations, and pro-forma invoices—so information is entered once and reused throughout the sales process.
 
-If you find the project useful or interesting, please consider giving it a ⭐.
+## What you can do
 
-## Feedback
+| Workspace | Capabilities |
+| --- | --- |
+| **Global map** | See prospects by country, check local business hours, and explore economic and trade context. |
+| **Customer database** | Import, filter, group, edit, and track prospects in a spreadsheet-style table. |
+| **Outreach workbench** | Research customers, prepare personalized emails, manage drafts, and keep follow-up history together. |
+| **Product lists** | Maintain cost, margin, selling price, lead time, and customer-safe price sheets. |
+| **Quotes & PI** | Reuse customer and product data to create, preview, revise, and export quotations and pro-forma invoices. |
+| **Sales workspace** | Work in English or Chinese, with light and dark themes for desktop and tablet workflows. |
 
-Ideas and feedback are welcome through [GitHub Issues](https://github.com/ThisisPeggy/Your-Customer-Map/issues).
+## Focused AI assistants
 
-Please do not submit customer data or other sensitive business information.
+Customer Map uses three assistants, each placed where the work happens:
 
-## Source Code
+- **Task Assistant** filters and groups prospects, then helps run repeatable outreach tasks.
+- **Workbench Assistant** works with the current customer, selected products, email draft, and outreach history.
+- **Sales Assistant** understands the current workspace and helps analyze markets, customers, and sales data.
+
+You can connect your own OpenClaw, Hermes, or Codex agent. Available research, Gmail, and automation actions depend on the tools and permissions configured for that agent.
+
+## Project status
+
+Customer Map is under active development. This repository is its official public showcase for product updates, screenshots, and feedback.
+
+If the project is useful or interesting to you, consider giving it a ⭐.
+
+## Feedback and privacy
+
+Ideas and bug reports are welcome through [GitHub Issues](https://github.com/ThisisPeggy/Your-Customer-Map/issues). Please do not include customer data, credentials, or other sensitive business information.
+
+## Source code
 
 Customer Map is proprietary software. Its source code, backend services, database configuration, and internal infrastructure are maintained privately and are not distributed through this repository.
 
