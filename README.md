@@ -32,6 +32,10 @@ The same customer record flows through the map, outreach workspace, product list
 | **Quotes & PI** | Reuse customer and product data to create, preview, revise, and export quotations and pro-forma invoices. |
 | **Sales workspace** | Work in English or Chinese, with light and dark themes for desktop and tablet workflows. |
 
+## Light theme
+
+![Customer Map light theme](./assets/home-light.png)
+
 ## Focused AI assistants
 
 Customer Map uses three assistants, each placed where the work happens:
